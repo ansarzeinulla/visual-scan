@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visual Scan - AI Powered Image Analyzer</title>
+    <link rel="stylesheet" href="styles.css">
+    <title>Visual Scan - AI Powered Image Analyzer</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/tesseract.js@v2.1.0/dist/tesseract.min.js"></script>
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Visual Scan</h1>
+            <nav class="tabs">
+                <button class="tab-btn active" data-tab="camera">Camera</button>
+                <button class="tab-btn" data-tab="results">Results</button>
+            </nav>
+        </header>
+
+        <main class="tab-content">
+            <!-- Camera Tab -->
+            <section id="camera" class="tab-panel active">
+                <div class="upload-section">
+                    <label for="imageUpload" class="primary-btn">
+                        <span class="icon">📷</span> Capture or Upload Image
+                    </label>
+                    <input type="file" id="imageUpload" accept="image/*" capture="camera" hidden>
+                </div>
+
+                <div id="editorSection" class="editor-section hidden">
+                    <div class="canvas-header">
+                        <h3>Image Editor</h3>
+                        <button id="closeEditor" class="close-btn">&times;</button>
+                    </div>
+                    
+                    <div class="canvas-container">
+                        <div class="canvas-wrapper">
+                            <canvas id="mainCanvas"></canvas>
+                            <div id="cropOverlay" class="crop-overlay hidden"></div>
+                        </div>
+                    </div>
+
+                    <div class="controls-panel">
+                        <div class="control-group">
+                            <button id="rotateLeft" title="Rotate Left"><span class="icon">↺</span></button>
+                            <button id="rotateRight" title="Rotate Right"><span class="icon">↻</span></button>
+                            <button id="resetEditorBtn" class="small-btn">Reset All</button>
+                        </div>
+                        
+                        <div class="control-grid">
+                            <div class="control-group range-group">
+                                <label for="brightnessRange">Brightness</label>
+                                <input type="range" id="brightnessRange" min="0" max="200" value="100">
+                            </div>
+                            <div class="control-group range-group">
+                                <label for="contrastRange">Contrast</label>
+                                <input type="range" id="contrastRange" min="0" max="200" value="100">
+                            </div>
+                        </div>
+
+                        <div class="crop-controls">
+                            <h4>Crop Area (%)</h4>
+                            <div class="control-grid">
+                                <div class="control-group range-group">
+                                    <label for="cropLeft">Left</label>
+                                    <input type="range" id="cropLeft" min="0" max="100" value="0">
+                                </div>
+                                <div class="control-group range-group">
+                                    <label for="cropRight">Right</label>
+                                    <input type="range" id="cropRight" min="0" max="100" value="100">
+                                </div>
+                                <div class="control-group range-group">
+                                    <label for="cropTop">Top</label>
+                                    <input type="range" id="cropTop" min="0" max="100" value="0">
+                                </div>
+                                <div class="control-group range-group">
+                                    <label for="cropBottom">Bottom</label>
+                                    <input type="range" id="cropBottom" min="0" max="100" value="100">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="processing-section">
+                        <button id="processBtn" class="primary-btn">Process Image</button>
+                        
+                        <div id="ocrLoading" class="loading-state hidden">
+                            <div class="spinner"></div>
+                            <span>Extracting text...</span>
+                        </div>
+
+                        <div id="ocrResultContainer" class="result-container hidden">
+                            <h4>Extracted Text</h4>
+                            <div id="ocrText" class="text-box"></div>
+                            <button id="analyzeBtn" class="primary-btn secondary">AI Analyze</button>
+                        </div>
+
+                        <div id="aiLoading" class="loading-state hidden">
+                            <div class="spinner"></div>
+                            <span>Analyzing with AI...</span>
+                        </div>
+
+                        <div id="aiResultContainer" class="result-container hidden">
+                            <h4>AI Analysis</h4>
+                            <div id="aiText" class="text-box"></div>
+                            <div id="aiError" class="error-box hidden"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Results Tab -->
+            <section id="results" class="tab-panel">
+                <div class="results-dashboard">
+                    <div class="filter-controls">
+                        <div class="filter-row">
+                            <input type="text" id="filterFilename" placeholder="Filter by Filename...">
+                            <input type="date" id="filterDate" title="Filter by Date">
+                            <input type="text" id="filterClassification" placeholder="Filter by Classification...">
+                        </div>
+                        <div class="filter-row">
+                            <input type="text" id="filterText" placeholder="Filter by Extracted Text...">
+                            <input type="text" id="filterSummary" placeholder="Filter by Summary...">
+                            <select id="sortOrder">
+                                <option value="desc">Date Descending</option>
+                                <option value="asc">Date Ascending</option>
+                            </select>
+                            <button id="applyFiltersBtn" class="small-btn primary">Apply Filters</button>
+                        </div>
+                    </div>
+
+                    <div id="paginationTop" class="pagination-controls"></div>
+
+                    <div class="table-wrapper">
+                        <table id="resultsTable">
+                            <thead>
+                                <tr>
+                                    <th>Filename</th>
+                                    <th>Date Scanned</th>
+                                    <th>Extracted Text</th>
+                                    <th>Classification</th>
+                                    <th>Summary</th>
+                                </tr>
+                            </thead>
+                            <tbody id="resultsBody">
+                                <!-- Results will be injected here -->
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div id="paginationBottom" class="pagination-controls"></div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>

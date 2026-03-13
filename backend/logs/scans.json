@@ -1,0 +1,261 @@
+[
+    {
+        "filename": "doc1.pdf",
+        "date_scanned": "2026-03-10 10:00:00",
+        "extracted_text": "Sample text for document 1",
+        "classification": "Invoice",
+        "summary": "Invoice for consultants"
+    },
+    {
+        "filename": "doc2.jpg",
+        "date_scanned": "2026-03-11 11:30:00",
+        "extracted_text": "Extracted text from doc 2",
+        "classification": "Receipt",
+        "summary": "Lunch receipt"
+    },
+    {
+        "filename": "report_final.docx",
+        "date_scanned": "2026-03-12 09:15:00",
+        "extracted_text": "Quarterly report summary",
+        "classification": "Report",
+        "summary": "Q1 performance"
+    },
+    {
+        "filename": "memo_internal.txt",
+        "date_scanned": "2026-03-13 14:00:00",
+        "extracted_text": "Internal memo regarding office move",
+        "classification": "Memo",
+        "summary": "Office relocation steps"
+    },
+    {
+        "filename": "extra_doc_1.png",
+        "date_scanned": "2026-03-13 14:05:00",
+        "extracted_text": "Additional data scan 1",
+        "classification": "Technical",
+        "summary": "Tech specs"
+    },
+    {
+        "filename": "extra_doc_2.png",
+        "date_scanned": "2026-03-13 14:10:00",
+        "extracted_text": "Additional data scan 2",
+        "classification": "Technical",
+        "summary": "Tech specs"
+    },
+    {
+        "filename": "extra_doc_3.png",
+        "date_scanned": "2026-03-13 14:15:00",
+        "extracted_text": "Additional data scan 3",
+        "classification": "Technical",
+        "summary": "Tech specs"
+    },
+    {
+        "filename": "extra_doc_4.png",
+        "date_scanned": "2026-03-13 14:20:00",
+        "extracted_text": "Additional data scan 4",
+        "classification": "Technical",
+        "summary": "Tech specs"
+    },
+    {
+        "filename": "extra_doc_5.png",
+        "date_scanned": "2026-03-13 14:25:00",
+        "extracted_text": "Additional data scan 5",
+        "classification": "Technical",
+        "summary": "Tech specs"
+    },
+    {
+        "filename": "extra_doc_6.png",
+        "date_scanned": "2026-03-13 14:30:00",
+        "extracted_text": "Additional data scan 6",
+        "classification": "Technical",
+        "summary": "Tech specs"
+    },
+    {
+        "filename": "extra_doc_7.png",
+        "date_scanned": "2026-03-13 14:35:00",
+        "extracted_text": "Additional data scan 7",
+        "classification": "Technical",
+        "summary": "Tech specs"
+    },
+    {
+        "filename": "extra_doc_8.png",
+        "date_scanned": "2026-03-13 14:40:00",
+        "extracted_text": "Additional data scan 8",
+        "classification": "Technical",
+        "summary": "Tech specs"
+    },
+    {
+        "filename": "extra_doc_9.png",
+        "date_scanned": "2026-03-13 14:45:00",
+        "extracted_text": "Additional data scan 9",
+        "classification": "Technical",
+        "summary": "Tech specs"
+    },
+    {
+        "filename": "extra_doc_10.png",
+        "date_scanned": "2026-03-13 14:50:00",
+        "extracted_text": "Additional data scan 10",
+        "classification": "Technical",
+        "summary": "Tech specs"
+    },
+    {
+        "filename": "extra_doc_11.png",
+        "date_scanned": "2026-03-13 14:55:00",
+        "extracted_text": "Additional data scan 11",
+        "classification": "Technical",
+        "summary": "Tech specs"
+    },
+    {
+        "filename": "extra_doc_12.png",
+        "date_scanned": "2026-03-13 15:00:00",
+        "extracted_text": "Additional data scan 12",
+        "classification": "Technical",
+        "summary": "Tech specs"
+    },
+    {
+        "filename": "extra_doc_13.png",
+        "date_scanned": "2026-03-13 15:05:00",
+        "extracted_text": "Additional data scan 13",
+        "classification": "Technical",
+        "summary": "Tech specs"
+    },
+    {
+        "filename": "extra_doc_14.png",
+        "date_scanned": "2026-03-13 15:10:00",
+        "extracted_text": "Additional data scan 14",
+        "classification": "Technical",
+        "summary": "Tech specs"
+    },
+    {
+        "filename": "extra_doc_15.png",
+        "date_scanned": "2026-03-13 15:15:00",
+        "extracted_text": "Additional data scan 15",
+        "classification": "Technical",
+        "summary": "Tech specs"
+    },
+    {
+        "filename": "extra_doc_16.png",
+        "date_scanned": "2026-03-13 15:20:00",
+        "extracted_text": "Additional data scan 16",
+        "classification": "Technical",
+        "summary": "Tech specs"
+    },
+    {
+        "filename": "extra_doc_17.png",
+        "date_scanned": "2026-03-13 15:25:00",
+        "extracted_text": "Additional data scan 17",
+        "classification": "Technical",
+        "summary": "Tech specs"
+    },
+    {
+        "filename": "extra_doc_18.png",
+        "date_scanned": "2026-03-13 15:30:00",
+        "extracted_text": "Additional data scan 18",
+        "classification": "Technical",
+        "summary": "Tech specs"
+    },
+    {
+        "filename": "extra_doc_19.png",
+        "date_scanned": "2026-03-13 15:35:00",
+        "extracted_text": "Additional data scan 19",
+        "classification": "Technical",
+        "summary": "Tech specs"
+    },
+    {
+        "filename": "extra_doc_20.png",
+        "date_scanned": "2026-03-13 15:40:00",
+        "extracted_text": "Additional data scan 20",
+        "classification": "Technical",
+        "summary": "Tech specs"
+    },
+    {
+        "filename": "extra_doc_21.png",
+        "date_scanned": "2026-03-13 15:45:00",
+        "extracted_text": "Additional data scan 21",
+        "classification": "Technical",
+        "summary": "Tech specs"
+    },
+    {
+        "filename": "tg_image_4241662195.png",
+        "date_scanned": "2026-03-13 09:05:54",
+        "extracted_text": "Course Underload Form Course Withdrawal Form Leave of Absence Form Minor Declaration Form Second Major Declaration Form\nVoluntary Withdrawal Form Change of Personal Info Form\n- o . 7y . o D -",
+        "classification": "Invoice",
+        "summary": "A formal billing document for services or goods provided."
+    },
+    {
+        "filename": "tg_image_4241662195.png",
+        "date_scanned": "2026-03-13 09:06:00",
+        "extracted_text": "Course Underload Form Course Withdrawal Form Leave of Absence Form Minor Declaration Form Second Major Declaration Form\nVoluntary Withdrawal Form Change of Personal Info Form\n- o . 7y . o D -",
+        "classification": "Technical Document",
+        "summary": "A detailed document explaining system architecture or processes."
+    },
+    {
+        "filename": "tg_image_4241662195.png",
+        "date_scanned": "2026-03-13 09:06:02",
+        "extracted_text": "Course Underload Form Course Withdrawal Form Leave of Absence Form Minor Declaration Form Second Major Declaration Form\nVoluntary Withdrawal Form Change of Personal Info Form\n- o . 7y . o D -",
+        "classification": "Promotional Flyer",
+        "summary": "A document intended for advertising products or events."
+    },
+    {
+        "filename": "tg_image_4241662195.png",
+        "date_scanned": "2026-03-13 09:19:12",
+        "extracted_text": "Course Underload Form Course Withdrawal Form Leave of Absence Form Minor Declaration Form Second Major Declaration Form\nVoluntary Withdrawal Form Change of Personal Info Form\n- o . 7y . o D -",
+        "classification": "Academic Forms",
+        "summary": "The document appears to list various academic forms, including course withdrawals, leaves of absence, and declarations for minors or second majors. These forms are typically used by students to make changes to their academic programs or personal information."
+    },
+    {
+        "filename": "tg_image_4241662195.png",
+        "date_scanned": "2026-03-13 09:19:15",
+        "extracted_text": "Course Underload Form Course Withdrawal Form Leave of Absence Form Minor Declaration Form Second Major Declaration Form\nVoluntary Withdrawal Form Change of Personal Info Form\n- o . 7y . o D -",
+        "classification": "Academic Form List",
+        "summary": "The document lists various academic forms, including course withdrawal, leave of absence, and major declaration forms. It appears to be a compilation of available forms for students to manage their academic records."
+    },
+    {
+        "filename": "tg_image_4241662195.png",
+        "date_scanned": "2026-03-13 09:19:16",
+        "extracted_text": "Course Underload Form Course Withdrawal Form Leave of Absence Form Minor Declaration Form Second Major Declaration Form\nVoluntary Withdrawal Form Change of Personal Info Form\n- o . 7y . o D -",
+        "classification": "Academic Form",
+        "summary": "The document appears to list various academic forms, including course withdrawal, leave of absence, and major declaration forms. It seems to be a collection of available forms for students to manage their academic progress."
+    },
+    {
+        "filename": "tg_image_4241662195.png",
+        "date_scanned": "2026-03-13 09:19:17",
+        "extracted_text": "Course Underload Form Course Withdrawal Form Leave of Absence Form Minor Declaration Form Second Major Declaration Form\nVoluntary Withdrawal Form Change of Personal Info Form\n- o . 7y . o D -",
+        "classification": "Academic Forms",
+        "summary": "The document appears to be a list of various academic forms, including course withdrawal and declaration forms. These forms are typically used by students to manage their academic programs and personal information."
+    },
+    {
+        "filename": "tg_image_4241662195.png",
+        "date_scanned": "2026-03-13 09:19:17",
+        "extracted_text": "Course Underload Form Course Withdrawal Form Leave of Absence Form Minor Declaration Form Second Major Declaration Form\nVoluntary Withdrawal Form Change of Personal Info Form\n- o . 7y . o D -",
+        "classification": "Academic Form",
+        "summary": "The document appears to list various academic forms, including course withdrawal, leave of absence, and declaration forms. It seems to be an index or catalog of forms related to student academic affairs."
+    },
+    {
+        "filename": "tg_image_4241662195.png",
+        "date_scanned": "2026-03-13 09:26:52",
+        "extracted_text": "Course Withdrawal Form",
+        "classification": "Academic Form",
+        "summary": "The document appears to be a form for withdrawing from a course, requiring student information and possibly approval from academic advisors."
+    },
+    {
+        "filename": "tg_image_4241662195.png",
+        "date_scanned": "2026-03-13 09:26:54",
+        "extracted_text": "Course Withdrawal Form",
+        "classification": "Academic Form",
+        "summary": "The document appears to be a course withdrawal form, used for students to officially drop a course. It likely requires student and course information for processing."
+    },
+    {
+        "filename": "Epic.jpg",
+        "date_scanned": "2026-03-13 09:27:14",
+        "extracted_text": "-\n\ne n & ;\n\ni T : ; -\n\n\\ L )\u00a2 fifids %Q}I ,\nil - A R T \u00bb- i TR\n\u2018 iy\nW nsu\ufb01x\u2018\nX S",
+        "classification": "Image Caption or OCR Output",
+        "summary": "The text appears to be a jumbled collection of characters, possibly the result of an Optical Character Recognition (OCR) error or a corrupted text extraction from an image file."
+    },
+    {
+        "filename": "Epic.jpg",
+        "date_scanned": "2026-03-13 09:27:53",
+        "extracted_text": "I |\n[FT]\n(o PP",
+        "classification": "Image Description",
+        "summary": "The document 'Epic.jpg' contains a minimal text description, possibly hinting at an image file with limited textual content."
+    }
+]
