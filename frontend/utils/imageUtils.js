@@ -1,7 +1,3 @@
-/**
- * Image Utilities for Canvas Manipulation
- */
-
 export const drawToCanvas = (image, canvas) => {
     const ctx = canvas.getContext('2d', { willReadFrequently: true });
     canvas.width = image.width;
@@ -11,23 +7,23 @@ export const drawToCanvas = (image, canvas) => {
 
 export const applyFilters = (canvas, originalImage, settings) => {
     const ctx = canvas.getContext('2d', { willReadFrequently: true });
-    const { brightness, contrast, grayscale } = settings;
+    const { brightness, contrast } = settings;
 
     // Ensure canvas dimensions match the current state image
     canvas.width = originalImage.width;
     canvas.height = originalImage.height;
 
     ctx.clearRect(0, 0, canvas.width, canvas.height);
-    
+
     // Apply filters directly to the context
-    ctx.filter = `brightness(${brightness}%) contrast(${contrast}%) grayscale(${grayscale ? 100 : 0}%)`;
+    ctx.filter = `brightness(${brightness}%) contrast(${contrast}%)`;
     ctx.drawImage(originalImage, 0, 0);
 };
 
 export const rotateCanvas = (canvas, degrees) => {
     return new Promise((resolve) => {
         const ctx = canvas.getContext('2d', { willReadFrequently: true });
-        
+
         const tempCanvas = document.createElement('canvas');
         const tempCtx = tempCanvas.getContext('2d');
         tempCanvas.width = canvas.width;
@@ -55,7 +51,7 @@ export const rotateCanvas = (canvas, degrees) => {
 export const cropCanvas = (canvas, originalImage, cropSettings) => {
     return new Promise((resolve) => {
         const { left, right, top, bottom } = cropSettings;
-        
+
         const x = (left / 100) * originalImage.width;
         const y = (top / 100) * originalImage.height;
         const width = originalImage.width * (1 - (left + right) / 100);

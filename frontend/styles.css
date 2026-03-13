@@ -34,12 +34,6 @@ header {
     margin-bottom: 30px;
 }
 
-header h1 {
-    font-weight: 700;
-    font-size: 2rem;
-    margin-bottom: 20px;
-}
-
 .tabs {
     display: flex;
     justify-content: center;
@@ -95,6 +89,13 @@ header h1 {
     background: var(--primary-hover);
     transform: translateY(-2px);
     box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3);
+}
+
+.primary-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
 }
 
 .primary-btn.secondary {
@@ -169,10 +170,10 @@ header h1 {
     border: 3px dashed transparent;
     /* Interior hint */
     background: rgba(0, 0, 0, 0.05);
-    
+
     /* Rainbow border logic */
-    background-image: linear-gradient(rgba(0,0,0,0.05), rgba(0,0,0,0.05)), 
-                      linear-gradient(to right, red, orange, yellow, green, cyan, blue, violet, red);
+    background-image: linear-gradient(rgba(0, 0, 0, 0.05), rgba(0, 0, 0, 0.05)),
+        linear-gradient(to right, red, orange, yellow, green, cyan, blue, violet, red);
     background-origin: padding-box, border-box;
     background-clip: padding-box, border-box;
 }
@@ -182,7 +183,10 @@ header h1 {
 .crop-overlay::before {
     content: '';
     position: absolute;
-    top: -3px; left: -3px; right: -3px; bottom: -3px;
+    top: -3px;
+    left: -3px;
+    right: -3px;
+    bottom: -3px;
     border: 3px dashed #000;
     background: linear-gradient(to right, red, orange, yellow, green, cyan, blue, violet, red);
     -webkit-mask: url("data:image/svg+xml,%3csvg width='100%25' height='100%25' xmlns='http://www.w3.org/2000/svg'%3e%3crect width='100%25' height='100%25' fill='none' stroke='black' stroke-width='4' stroke-dasharray='10%2c10' stroke-dashoffset='0' stroke-linecap='square'/%3e%3c/svg%3e");
@@ -205,18 +209,19 @@ header h1 {
     content: '';
     position: absolute;
     inset: 0;
-    padding: 2px; /* Border thickness */
+    padding: 2px;
+    /* Border thickness */
     background: linear-gradient(to right, red, orange, yellow, green, cyan, blue, violet, red);
-    -webkit-mask: 
-       repeating-linear-gradient(90deg, black 0 10px, transparent 0 20px) top / 100% 2px no-repeat,
-       repeating-linear-gradient(90deg, black 0 10px, transparent 0 20px) bottom / 100% 2px no-repeat,
-       repeating-linear-gradient(0deg, black 0 10px, transparent 0 20px) left / 2px 100% no-repeat,
-       repeating-linear-gradient(0deg, black 0 10px, transparent 0 20px) right / 2px 100% no-repeat;
-    mask: 
-       repeating-linear-gradient(90deg, black 0 10px, transparent 0 20px) top / 100% 2px no-repeat,
-       repeating-linear-gradient(90deg, black 0 10px, transparent 0 20px) bottom / 100% 2px no-repeat,
-       repeating-linear-gradient(0deg, black 0 10px, transparent 0 20px) left / 2px 100% no-repeat,
-       repeating-linear-gradient(0deg, black 0 10px, transparent 0 20px) right / 2px 100% no-repeat;
+    -webkit-mask:
+        repeating-linear-gradient(90deg, black 0 10px, transparent 0 20px) top / 100% 2px no-repeat,
+        repeating-linear-gradient(90deg, black 0 10px, transparent 0 20px) bottom / 100% 2px no-repeat,
+        repeating-linear-gradient(0deg, black 0 10px, transparent 0 20px) left / 2px 100% no-repeat,
+        repeating-linear-gradient(0deg, black 0 10px, transparent 0 20px) right / 2px 100% no-repeat;
+    mask:
+        repeating-linear-gradient(90deg, black 0 10px, transparent 0 20px) top / 100% 2px no-repeat,
+        repeating-linear-gradient(90deg, black 0 10px, transparent 0 20px) bottom / 100% 2px no-repeat,
+        repeating-linear-gradient(0deg, black 0 10px, transparent 0 20px) left / 2px 100% no-repeat,
+        repeating-linear-gradient(0deg, black 0 10px, transparent 0 20px) right / 2px 100% no-repeat;
     pointer-events: none;
 }
 
@@ -367,7 +372,9 @@ input[type="range"] {
 }
 
 @keyframes spin {
-    to { transform: rotate(360deg); }
+    to {
+        transform: rotate(360deg);
+    }
 }
 
 /* Results Dashboard */
@@ -441,7 +448,8 @@ input[type="range"] {
     font-size: 0.85rem;
 }
 
-#resultsTable th, #resultsTable td {
+#resultsTable th,
+#resultsTable td {
     padding: 12px;
     text-align: left;
     border-bottom: 1px solid var(--border-color);
@@ -459,10 +467,13 @@ input[type="range"] {
 }
 
 #resultsTable td {
-    max-width: 300px; /* Adjusted max-width as per user's example */
+    max-width: 300px;
+    /* Adjusted max-width as per user's example */
     word-wrap: break-word;
-    white-space: pre-line; /* Allows wrapping and preserves line breaks */
-    vertical-align: top; /* Aligns content to the top */
+    white-space: pre-line;
+    /* Allows wrapping and preserves line breaks */
+    vertical-align: top;
+    /* Aligns content to the top */
     /* Removed: overflow: hidden; text-overflow: ellipsis; white-space: nowrap; */
 }
 
@@ -475,7 +486,7 @@ input[type="range"] {
     .app-container {
         padding: 10px;
     }
-    
+
     .primary-btn {
         max-width: none;
     }

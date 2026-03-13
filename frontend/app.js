@@ -32,7 +32,6 @@ const cropBottom = document.getElementById('cropBottom');
 // State
 let baseImage = null; // The original uploaded image (never changes unless new upload)
 let workingImage = null; // The image after cumulative crops and rotations
-let isGrayscale = false;
 
 // --- Tab Switching ---
 tabBtns.forEach(btn => {
@@ -84,7 +83,6 @@ function resetUIResults() {
 function resetAllEditorStates() {
     brightnessRange.value = 100;
     contrastRange.value = 100;
-    isGrayscale = false;
     cropLeft.value = 0;
     cropRight.value = 100;
     cropTop.value = 0;
@@ -104,18 +102,16 @@ function updateEffects() {
     imageUtils.applyFilters(mainCanvas, workingImage, {
         brightness: brightnessRange.value,
         contrast: contrastRange.value,
-        grayscale: isGrayscale
     });
     updateCropOverlay();
 }
 
 function updateCropOverlay() {
-    // Show a visual preview of the crop on top of the canvas
     const canvasWidth = mainCanvas.offsetWidth;
     const canvasHeight = mainCanvas.offsetHeight;
-    
+
     cropOverlay.classList.remove('hidden');
-    
+
     const leftPx = (cropLeft.value / 100) * canvasWidth;
     const topPx = (cropTop.value / 100) * canvasHeight;
     const widthPx = ((cropRight.value - cropLeft.value) / 100) * canvasWidth;
@@ -131,25 +127,26 @@ function updateCropOverlay() {
     el.addEventListener('input', updateEffects);
 });
 
-// Removed Grayscale listener as it's redundant
-
 rotateLeft.addEventListener('click', async () => {
+    rotateLeft.disabled = true;
     workingImage = await imageUtils.rotateCanvas(mainCanvas, -90);
     updateEffects();
+    rotateLeft.disabled = false;
 });
 
 rotateRight.addEventListener('click', async () => {
+    rotateRight.disabled = true;
     workingImage = await imageUtils.rotateCanvas(mainCanvas, 90);
     updateEffects();
+    rotateRight.disabled = false;
 });
 
 async function handleCrop() {
     if (!workingImage) return;
-    
-    // Check if any crop is actually selected
-    const hasCrop = parseInt(cropLeft.value) > 0 || parseInt(cropRight.value) > 0 || 
-                    parseInt(cropTop.value) > 0 || parseInt(cropBottom.value) > 0;
-    
+
+    const hasCrop = parseInt(cropLeft.value) > 0 || parseInt(cropRight.value) < 100 ||
+        parseInt(cropTop.value) > 0 || parseInt(cropBottom.value) < 100;
+
     if (!hasCrop) return;
 
     workingImage = await imageUtils.cropCanvas(mainCanvas, workingImage, {
@@ -158,8 +155,7 @@ async function handleCrop() {
         top: parseInt(cropTop.value),
         bottom: 100 - parseInt(cropBottom.value)
     });
-    
-    // Reset crop sliders after applying
+
     cropLeft.value = 0;
     cropRight.value = 100;
     cropTop.value = 0;
@@ -168,23 +164,19 @@ async function handleCrop() {
     cropOverlay.classList.add('hidden');
 }
 
-// Removed explicit Apply Crop button listener - crop is applied implicitly on process
-
 // --- OCR Processing ---
 processBtn.addEventListener('click', async () => {
-    // Implicitly apply crop if sliders are moved but not yet "applied"
-    await handleCrop();
-
-    ocrLoading.classList.remove('hidden');
-    ocrResultContainer.classList.add('hidden');
-    aiResultContainer.classList.add('hidden');
-
+    processBtn.disabled = true;
     try {
-        // Use a data URL to ensure Tesseract captures the EXACT state of the canvas
-        // (Resizes, rotations, and filters)
+        await handleCrop();
+
+        ocrLoading.classList.remove('hidden');
+        ocrResultContainer.classList.add('hidden');
+        aiResultContainer.classList.add('hidden');
+
         const imageData = mainCanvas.toDataURL('image/png');
         const { data: { text } } = await Tesseract.recognize(imageData, 'eng');
-        
+
         ocrText.textContent = text.trim() || "No text detected.";
         ocrResultContainer.classList.remove('hidden');
     } catch (error) {
@@ -193,11 +185,13 @@ processBtn.addEventListener('click', async () => {
         ocrResultContainer.classList.remove('hidden');
     } finally {
         ocrLoading.classList.add('hidden');
+        processBtn.disabled = false;
     }
 });
 
 // --- AI Analysis ---
 analyzeBtn.addEventListener('click', async () => {
+    analyzeBtn.disabled = true;
     aiLoading.classList.remove('hidden');
     aiResultContainer.classList.remove('hidden');
     aiText.textContent = '';
@@ -213,7 +207,7 @@ analyzeBtn.addEventListener('click', async () => {
         const response = await fetch('/analyze', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ 
+            body: JSON.stringify({
                 filename: filename,
                 text: ocrText.textContent,
                 date_scanned: dateScanned
@@ -234,6 +228,7 @@ analyzeBtn.addEventListener('click', async () => {
         aiError.classList.remove('hidden');
     } finally {
         aiLoading.classList.add('hidden');
+        analyzeBtn.disabled = false;
     }
 });
 
@@ -241,6 +236,12 @@ analyzeBtn.addEventListener('click', async () => {
 let currentPage = 1;
 
 async function loadResults(page = 1) {
+    const applyFiltersBtn = document.getElementById('applyFiltersBtn');
+    const pageBtns = document.querySelectorAll('.page-btn');
+    
+    if (applyFiltersBtn) applyFiltersBtn.disabled = true;
+    pageBtns.forEach(btn => btn.disabled = true);
+
     const resultsBody = document.getElementById('resultsBody');
     resultsBody.innerHTML = '<tr><td colspan="5" style="text-align:center; padding: 40px;">Loading results...</td></tr>';
 
@@ -268,6 +269,14 @@ async function loadResults(page = 1) {
     } catch (error) {
         console.error("Error loading results:", error);
         resultsBody.innerHTML = '<tr><td colspan="5" style="text-align:center; padding: 40px; color: red;">Error loading results. Please try again.</td></tr>';
+    } finally {
+        if (applyFiltersBtn) applyFiltersBtn.disabled = false;
+        pageBtns.forEach(btn => {
+            // Only re-enable if it's still in document (though not strictly necessary)
+            if (document.body.contains(btn)) {
+                btn.disabled = false;
+            }
+        });
     }
 }
 
@@ -295,7 +304,7 @@ function renderResults(items) {
 
 function renderPagination(totalPages, currentPage) {
     const containers = [document.getElementById('paginationTop'), document.getElementById('paginationBottom')];
-    
+
     containers.forEach(container => {
         container.innerHTML = '';
         if (totalPages <= 1) return;

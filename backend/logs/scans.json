@@ -257,5 +257,117 @@
         "extracted_text": "I |\n[FT]\n(o PP",
         "classification": "Image Description",
         "summary": "The document 'Epic.jpg' contains a minimal text description, possibly hinting at an image file with limited textual content."
+    },
+    {
+        "filename": "\u0421\u043d\u0438\u043c\u043e\u043a \u044d\u043a\u0440\u0430\u043d\u0430 2025-09-17 \u0432 16.05.11.png",
+        "date_scanned": "2026-03-13 10:56:16",
+        "extracted_text": ": = i A ~\nTPEBOBAHMUS HEOBXOAUMDBIU NAKET\nPETEMNEUTAOAR\nANANPETEHAEHTOB \\ AOKYMEHTOB\nANsi NPOXOXAEHUSA NPOrpaMmbl\nR IO 2\nol 3aseka pa6oToparens CepTudumkar\n/ N __ s y ; . Kasrect/ Qazaq Resmi Test\nT I e urn T3 4\nA 'E:\u2018:'? SAGD .33, st \\ (He MeHee yposHs B1)\ne i iiheriot ) b CepTUdMKaT yCTaHOBNEHHOM\n:\" E i L $opMbl 0 caaye 3K3amMeHa No BesycnoeHoe npurnalwexve\nT S R R UHOCTDAHHOMY S13bIKY (32 uckoyeHnem\n= 3HaHME Ka3aXCKOro A3biKa, COOTBETCTBYIOWMIA DUHaHCOBBIX YCNOBMIA)\n:} YCTaHOB/IEHHBIM MUHUMaNbHBIM TPE60BAHNAM %1\\ H epalen\n* n\ne S 8 C npunoxeHnem Mporpamma NpoxoxaeHns\nCTaXMPOBKU\n3HaHUe MHOCTPAHHOTO A3bIKa,\n@ COOTBETCTBYIOWEE YCTAHOBNEHHBIM JloKyMeHTHI, NOATBEPXAAIOLIME MenauumHckas cnpaska Ne072-y\nMUHUMaNbHBIM TPEGOBaHUAM TPYAOBYIO AATENLHOCTH, ANS MWL BBIEIKAIOWMX 33 PYGeX\n\u2014_\u2014 = a TakxkKe BbINUCKa O\n06wwmii cTax paboTsl He MeHee 3-X IeT, B TOM NEPeUMCNEeHHbIX 06s3aTeNbHbIX FVBRMONDS e,\nuucne nocneaHue 12 mecsues B BLIGPaHHOM MEHCUOHHbIX B3HOCaX\n06nacTv crneuManusaummn\ncpeaHui 6ann 6akanaspa unm\nCMEeUManuCTa He yYuTLIBIeTCS\n\u00a9OTpaboTKa No NoNy4YeHHO!\nCNeunanbHoOCTH\nLR ELR S S T g",
+        "classification": "Unintelligible/Cyphertext",
+        "summary": "The provided text appears to be a jumbled collection of characters and words, possibly a cyphertext or a scanned image with incorrect OCR, and does not convey any meaningful information in its current state."
+    },
+    {
+        "filename": "Epic.jpg",
+        "date_scanned": "2026-03-13 11:05:47",
+        "extracted_text": "\\ \\\nAN\n& T ;\n1\n' E Sagi\n\u2018% N T S\n& \" 4 \\ \u2018 3\na I\u2018Rnsik\u2018 \u2018\u201c\nA e \\\n\u2018!}\" -\n= N &",
+        "classification": "Unknown/Corrupted",
+        "summary": "The document appears to be corrupted or contains unrecognizable text, making it difficult to determine its content or purpose."
+    },
+    {
+        "filename": "Epic.jpg",
+        "date_scanned": "2026-03-13 11:05:47",
+        "extracted_text": "\\ \\\nAN\n& T ;\n1\n' E Sagi\n\u2018% N T S\n& \" 4 \\ \u2018 3\na I\u2018Rnsik\u2018 \u2018\u201c\nA e \\\n\u2018!}\" -\n= N &",
+        "classification": "Image with extracted text",
+        "summary": "The text appears to be a collection of random characters and symbols, possibly extracted from an image file named 'Epic.jpg' using Optical Character Recognition (OCR) technology. It does not form a coherent message or sentence."
+    },
+    {
+        "filename": "Epic.jpg",
+        "date_scanned": "2026-03-13 11:05:47",
+        "extracted_text": "\\ \\\nAN\n& T ;\n1\n' E Sagi\n\u2018% N T S\n& \" 4 \\ \u2018 3\na I\u2018Rnsik\u2018 \u2018\u201c\nA e \\\n\u2018!}\" -\n= N &",
+        "classification": "Corrupted Text",
+        "summary": "The document 'Epic.jpg' appears to contain garbled text, possibly due to a decoding error or corruption. The content is largely unreadable and lacks meaningful information."
+    },
+    {
+        "filename": "Epic.jpg",
+        "date_scanned": "2026-03-13 11:05:48",
+        "extracted_text": "\\ \\\nAN\n& T ;\n1\n' E Sagi\n\u2018% N T S\n& \" 4 \\ \u2018 3\na I\u2018Rnsik\u2018 \u2018\u201c\nA e \\\n\u2018!}\" -\n= N &",
+        "classification": "Unknown/Corrupted",
+        "summary": "The text appears to be corrupted or encoded, lacking coherent meaning or structure. It does not provide any meaningful information that can be summarized."
+    },
+    {
+        "filename": "Epic.jpg",
+        "date_scanned": "2026-03-13 11:05:48",
+        "extracted_text": "\\ \\\nAN\n& T ;\n1\n' E Sagi\n\u2018% N T S\n& \" 4 \\ \u2018 3\na I\u2018Rnsik\u2018 \u2018\u201c\nA e \\\n\u2018!}\" -\n= N &",
+        "classification": "Unreadable/Corrupted Text",
+        "summary": "The extracted text from 'Epic.jpg' appears to be corrupted or unreadable, containing a mix of symbols, letters, and numbers without a coherent meaning. It is likely that the text extraction process failed or the document contains non-textual data."
+    },
+    {
+        "filename": "Epic.jpg",
+        "date_scanned": "2026-03-13 11:05:48",
+        "extracted_text": "\\ \\\nAN\n& T ;\n1\n' E Sagi\n\u2018% N T S\n& \" 4 \\ \u2018 3\na I\u2018Rnsik\u2018 \u2018\u201c\nA e \\\n\u2018!}\" -\n= N &",
+        "classification": "Invalid/Corrupted Document",
+        "summary": "The extracted text from 'Epic.jpg' appears to be a jumbled collection of characters, suggesting the document may be corrupted or not a text-based file. It lacks any coherent or meaningful content."
+    },
+    {
+        "filename": "Epic.jpg",
+        "date_scanned": "2026-03-13 11:05:49",
+        "extracted_text": "\\ \\\nAN\n& T ;\n1\n' E Sagi\n\u2018% N T S\n& \" 4 \\ \u2018 3\na I\u2018Rnsik\u2018 \u2018\u201c\nA e \\\n\u2018!}\" -\n= N &",
+        "classification": "Image with extracted text",
+        "summary": "The extracted text appears to be a jumbled collection of characters and symbols, suggesting it may be an optical character recognition (OCR) error or a nonsensical snippet. The content does not convey any meaningful information."
+    },
+    {
+        "filename": "Epic.jpg",
+        "date_scanned": "2026-03-13 11:05:48",
+        "extracted_text": "\\ \\\nAN\n& T ;\n1\n' E Sagi\n\u2018% N T S\n& \" 4 \\ \u2018 3\na I\u2018Rnsik\u2018 \u2018\u201c\nA e \\\n\u2018!}\" -\n= N &",
+        "classification": "Jumbled Text",
+        "summary": "The provided text appears to be a nonsensical assortment of characters and symbols, lacking coherent meaning or structure. It does not convey any discernible message or content."
+    },
+    {
+        "filename": "Epic.jpg",
+        "date_scanned": "2026-03-13 11:05:48",
+        "extracted_text": "\\ \\\nAN\n& T ;\n1\n' E Sagi\n\u2018% N T S\n& \" 4 \\ \u2018 3\na I\u2018Rnsik\u2018 \u2018\u201c\nA e \\\n\u2018!}\" -\n= N &",
+        "classification": "Image with OCR text",
+        "summary": "The provided text appears to be a jumbled collection of characters, suggesting it may be a result of Optical Character Recognition (OCR) on an image with non-text content or corrupted text. The content does not form coherent sentences or phrases."
+    },
+    {
+        "filename": "Epic.jpg",
+        "date_scanned": "2026-03-13 11:05:49",
+        "extracted_text": "\\ \\\nAN\n& T ;\n1\n' E Sagi\n\u2018% N T S\n& \" 4 \\ \u2018 3\na I\u2018Rnsik\u2018 \u2018\u201c\nA e \\\n\u2018!}\" -\n= N &",
+        "classification": "Corrupted Text",
+        "summary": "The document 'Epic.jpg' contains garbled and unreadable text, likely due to incorrect extraction or encoding issues. The content appears to be nonsensical and lacks any coherent meaning."
+    },
+    {
+        "filename": "Epic.jpg",
+        "date_scanned": "2026-03-13 11:05:49",
+        "extracted_text": "\\ \\\nAN\n& T ;\n1\n' E Sagi\n\u2018% N T S\n& \" 4 \\ \u2018 3\na I\u2018Rnsik\u2018 \u2018\u201c\nA e \\\n\u2018!}\" -\n= N &",
+        "classification": "Damaged or Corrupted Text",
+        "summary": "The text appears to be a jumbled collection of characters, suggesting it may be corrupted or extracted from an image using an OCR tool with low accuracy. The content does not form a coherent message."
+    },
+    {
+        "filename": "Epic.jpg",
+        "date_scanned": "2026-03-13 11:05:49",
+        "extracted_text": "\\ \\\nAN\n& T ;\n1\n' E Sagi\n\u2018% N T S\n& \" 4 \\ \u2018 3\na I\u2018Rnsik\u2018 \u2018\u201c\nA e \\\n\u2018!}\" -\n= N &",
+        "classification": "Image with encoded text",
+        "summary": "The provided text appears to be a jumbled collection of characters, suggesting it may be an encoded or corrupted string. It is difficult to discern a clear meaning or context from the given text."
+    },
+    {
+        "filename": "Epic.jpg",
+        "date_scanned": "2026-03-13 11:05:49",
+        "extracted_text": "\\ \\\nAN\n& T ;\n1\n' E Sagi\n\u2018% N T S\n& \" 4 \\ \u2018 3\na I\u2018Rnsik\u2018 \u2018\u201c\nA e \\\n\u2018!}\" -\n= N &",
+        "classification": "Corrupted Text",
+        "summary": "The document 'Epic.jpg' appears to contain distorted or corrupted text, likely due to an error in the extraction process. The content is mostly unintelligible and lacks coherent sentences or meaningful information."
+    },
+    {
+        "filename": "Epic.jpg",
+        "date_scanned": "2026-03-13 11:10:51",
+        "extracted_text": "\\ \\\nAN\n& T ;\n1\n' E Sagi\n\u2018% N T S\n& \" 4 \\ \u2018 3\na I\u2018Rnsik\u2018 \u2018\u201c\nA e \\\n\u2018!}\" -\n= N &",
+        "classification": "Corrupted Text",
+        "summary": "The document 'Epic.jpg' appears to contain distorted and nonsensical text, possibly due to encoding issues or corruption. The content does not convey any meaningful information."
+    },
+    {
+        "filename": "\u0421\u043d\u0438\u043c\u043e\u043a \u044d\u043a\u0440\u0430\u043d\u0430 2025-09-17 \u0432 16.01.19.png",
+        "date_scanned": "2026-03-13 11:20:30",
+        "extracted_text": "() Ceptudmkar Kasrect/ Qazaq\nResmi Test\n(ypoBeHb He meHee B1)\n\n() MoTHBaUMOHHOE NCBMO\n\n() BesycnosHoe Npurnawenme (3a MCKIK\n$UHAHCOBbIX yCNOBMIA)\n\n() MeanumHckas cnpaska Ne072-y\nANS UL BBIE3KAIOWMX 33 PY6EX\n\n() JokyMeHT 06 ycnesaemocTu (ans nuu,\n06yu4aloWwmxcs 3a py6exom)",
+        "classification": "Technical Examination",
+        "summary": "The document appears to be a technical examination or test in a non-English language, likely Russian or a related dialect, with various sections and labels. It includes terms that could be related to computer science, mathematics, or engineering."
     }
 ]
